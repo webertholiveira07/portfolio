@@ -137,6 +137,13 @@ summary{cursor:pointer;color:var(--accent2);font-weight:600;font-size:15px;margi
 .res .meta div{font-size:13px;color:var(--muted)}
 .res .meta b{display:block;color:var(--accent2);font-size:clamp(22px,2.6vw,28px);font-family:"Space Grotesk";font-weight:700;line-height:1.15;margin-top:2px}
 .res a{color:var(--accent2);font-size:15px}
+.res.tiger{border-color:var(--accent)}
+.tg-top{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;align-items:start}
+@media(max-width:520px){.cmp.tg-t th,.cmp.tg-t td{white-space:normal;font-size:13.5px;padding:9px 4px}.cmp.tg-t td:nth-child(3){white-space:nowrap}}
+@media(max-width:860px){.tg-top{grid-template-columns:1fr}}
+.cmp.tg-t td:nth-child(2){color:var(--muted);font-weight:400}.tg-t td:nth-child(3){color:var(--accent2);font-weight:700}
+.tg-t th:nth-child(2),.tg-t td:nth-child(2){text-align:left}
+
 
 /* contact */
 .contact{text-align:center}
@@ -150,11 +157,12 @@ footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border
   <div class="wrap">
     <a class="brand" href="#top">Weberth Oliveira</a>
     <ul>
+      <li><a href="#intel">Market intel</a></li>
+      <li><a href="#results">Results</a></li>
       <li><a href="#story">Story</a></li>
       <li><a href="#bring">What I bring</a></li>
       <li><a href="#process">How I work</a></li>
       <li><a href="#work">Ad breakdowns</a></li>
-      <li><a href="#results">Results</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -167,7 +175,7 @@ footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border
     <p class="kicker">Portfolio</p>
     <h1>Weberth Oliveira</h1>
     <p class="role">Creative Strategist</p>
-    <p class="promise">I find out what the customer wants to hear, then use the data to decide which ads are worth making.</p>
+    <p class="promise">Your next winning ad already exists in the data. I find it before you spend a dollar.</p>
     <div class="btns">
       <a class="btn primary" href="#contact">Get in touch</a>
       <a class="btn ghost" href="#work">See the work</a>
@@ -184,6 +192,113 @@ footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border
   </div>
   </div>
 </header>
+
+<style>
+.intel-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0}
+@media(max-width:760px){.intel-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.intel-kpis div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px;color:var(--muted)}
+.intel-kpis b{display:block;font-family:"Space Grotesk";font-size:clamp(24px,3vw,32px);color:var(--accent2);line-height:1.1;margin-bottom:4px}
+.intel-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:860px){.intel-grid{grid-template-columns:1fr}}
+.nb{display:grid;grid-template-columns:150px minmax(0,1fr) 46px;gap:10px;align-items:center;font-size:14.5px;margin:9px 0}
+@media(max-width:460px){.nb{grid-template-columns:110px minmax(0,1fr) 40px;font-size:13px}}
+.nb .t{height:12px;border-radius:99px;background:#1d2556;overflow:hidden}.nb .t i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.nb b{text-align:right;font-family:"Space Grotesk"}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.cmp th,.cmp td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.cmp th:first-child,.cmp td:first-child{text-align:left;white-space:normal}
+.cmp th{color:var(--muted);font-weight:600;font-size:13px}
+.cmp td:nth-child(2){color:var(--accent2);font-weight:700}
+.intel-take{margin-top:18px}
+.intel-take li{margin-bottom:10px;color:var(--muted)}
+.intel-take li strong{color:var(--text)}
+.src{font-size:13px;color:var(--muted);margin-top:14px}
+</style>
+<section id="intel">
+  <div class="wrap">
+    <p class="kicker">Market intelligence</p>
+    <h2>I tracked 3,000+ offers to learn what the top 1% does differently</h2>
+    <p class="lead">As a competitive intelligence analyst, I monitored every master account on BuyGoods, one of the biggest US health-offer marketplaces. Here's what one month of that data showed, and how it shapes the ads I write.</p>
+    <div class="intel-kpis">
+      <div><b>3,198</b>Accounts tracked in one month</div>
+      <div><b>$73.8M</b>Gross sales across all offers</div>
+      <div><b>57%</b>Of all sales came from the top 1% of offers</div>
+      <div><b>13</b>Offers passed $1M in the month</div>
+    </div>
+    <div class="intel-grid">
+      <div class="card"><h3 style="font-size:18px;margin-bottom:6px">Where the top 50 offers made their money</h3>
+        <div class="nb"><span>Weight loss</span><div class="t"><i style="width:100%"></i></div><b>29%</b></div>
+        <div class="nb"><span>Memory</span><div class="t"><i style="width:84%"></i></div><b>25%</b></div>
+        <div class="nb"><span>Diabetes</span><div class="t"><i style="width:42%"></i></div><b>12%</b></div>
+        <div class="nb"><span>Erectile dysfunction</span><div class="t"><i style="width:20%"></i></div><b>6%</b></div>
+        <div class="nb"><span>Blood pressure</span><div class="t"><i style="width:13%"></i></div><b>4%</b></div>
+        <div class="nb"><span>Skin care</span><div class="t"><i style="width:13%"></i></div><b>4%</b></div>
+        <div class="nb"><span>Neuropathy</span><div class="t"><i style="width:12%"></i></div><b>3%</b></div>
+      </div>
+      <div class="card"><h3 style="font-size:18px;margin-bottom:6px">Top 50 offers vs. everyone else</h3>
+        <table class="cmp"><thead><tr><th>Median</th><th>Top 50</th><th>The rest</th></tr></thead><tbody>
+          <tr><td>Average order value</td><td>$368</td><td>$220</td></tr>
+          <tr><td>Conversion rate</td><td>1.0%</td><td>0.38%</td></tr>
+          <tr><td>Earnings per click</td><td>$0.52</td><td>$0.01</td></tr>
+        </tbody></table>
+        <ul class="intel-take">
+          <li><strong>Winners sell bigger orders.</strong> A 67% higher AOV means bundles and stronger offers, so I write ads that sell the outcome, not one bottle.</li>
+          <li><strong>Winners convert 2.6x better.</strong> The ad, the page and the offer tell one story. I write the hook to match the page, not just to get the click.</li>
+          <li><strong>Three desires drive most of the money.</strong> Weight, memory and blood sugar. I start angle research where the market already spends.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Source: BuyGoods master accounts report, August 2026, from my competitive intelligence work. Offers are other companies' products; figures are aggregated and no single offer's sales are shown.</p>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <p class="kicker">Results</p>
+    <h2>Offers and campaigns I worked on</h2>
+    <p class="lead">US health offers I worked on as a competitive intelligence analyst, and accounts I managed as a media buyer. Revenue is the offer's or the brand's total, built with the team.</p>
+    <div class="card res tiger" style="margin-top:26px">
+      <div class="tg-top"><div><h3>Tiger Offers</h3><p class="when">Competitive Intelligence Analyst · Apr 2026 – Oct 2026 · 7 mos</p><p>US nutra offers sold on BuyGoods · 20 offers across 10 health niches.</p></div>
+      <div class="meta"><div>Total revenue<b>$60M+</b></div><div>Gross sales in 20 days<b>$603K</b></div><div>Top offer · Nervolyn<b>$237K</b></div><div>AOV of top offers<b>$318–$401</b></div></div></div>
+      <p>Tiger's own offers I supported. I found the winning VSLs and mechanisms the team modeled, ranked competitor VSLs by traffic, and delivered offers and replacements ready to launch.</p>
+      <table class="cmp tg-t"><thead><tr><th>Offer</th><th>Niche</th><th>Gross sales</th></tr></thead><tbody>
+        <tr><td>Nervolyn</td><td>Neuropathy</td><td>$236.8K</td></tr>
+        <tr><td>Audileaf</td><td>Tinnitus</td><td>$83.8K</td></tr>
+        <tr><td>Prostafense</td><td>Prostate</td><td>$77.2K</td></tr>
+        <tr><td>Visium Pro</td><td>Vision</td><td>$45.9K</td></tr>
+        <tr><td>FloraNew</td><td>Gut health</td><td>$39.3K</td></tr>
+        <tr><td>Marobrain</td><td>Memory</td><td>$37.1K</td></tr>
+        <tr><td>NailsCleanPro</td><td>Nail fungus</td><td>$23.5K</td></tr>
+        <tr><td>Booster XT</td><td>Erectile dysfunction</td><td>$17.0K</td></tr>
+        <tr><td>IronPulseX</td><td>Erectile dysfunction</td><td>$9.6K</td></tr>
+        <tr><td>Gluco Recover</td><td>Blood sugar</td><td>$9.2K</td></tr>
+        <tr><td>10 more offers</td><td>Weight loss, ED, blood sugar</td><td>$24.5K</td></tr>
+        <tr><td><b>Total</b></td><td>20 offers</td><td>$603K</td></tr>
+      </tbody></table>
+      <p class="src">Sources: BuyGoods master accounts report, Aug 1–20, 2026, gross sales before refunds. Total revenue: R$350M+ reported by Tiger Offers, one of Brazil's largest affiliate operations, converted to USD.</p>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <div class="card res">
+        <h3>ManClub</h3><p class="when">Media Buyer · Sep 2024 – Oct 2024 · 2 mos</p><p>DTC brand · Men's personal care and grooming.</p>
+        <div class="meta"><div>ROAS<b>2.5–3.0</b></div><div>Brand revenue / year<b>$900K</b></div></div>
+        <p>Meta, Google, YouTube, TikTok and Taboola ads.</p>
+        <a href="https://drive.google.com/drive/folders/1TrFzEVZznpLdtB5cu5Nm_VermPfo-6vv" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+      <div class="card res">
+        <h3>Idebrasil · Rodrigo Ribas</h3><p class="when">Media Buyer · Jan 2024 – Aug 2024 · 8 mos</p><p>Launch · Mentor for small business owners in Santa Catarina.</p>
+        <div class="meta"><div>ROAS<b>50–77</b></div><div>Revenue / year<b>$1.2M</b></div></div>
+        <p>Facebook Ads.</p>
+        <a href="https://drive.google.com/drive/folders/1EPmflo9MrD8M4CFMedae2qgniNH08cZs" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+      <div class="card res">
+        <h3>Elida Dias</h3><p class="when">Media Buyer · Jan 2025 – Mar 2025 · 3 mos</p><p>Info product · Businesswoman and mentor for digital producers.</p>
+        <div class="meta"><div>ROAS<b>1.8–2.3</b></div><div>Revenue / year<b>$720K</b></div></div>
+        <p>Facebook Ads.</p>
+        <a href="https://drive.google.com/drive/folders/1r9rbO2cUzBH6LZDu7OvVInRSMrCoHb3I" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="story">
   <div class="wrap story">
@@ -235,34 +350,6 @@ footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border
     <p class="lead">Each card shows the ad, the strategy behind it, and its <strong>invisible structure</strong>: what every single line is doing in the viewer's head, reduced to a skeleton I can model in new ads.</p>
     <div class="filters" id="filters"></div>
     <div id="ads"></div>
-  </div>
-</section>
-
-<section id="results">
-  <div class="wrap">
-    <p class="kicker">Media buying results</p>
-    <h2>Campaigns I ran</h2>
-    <p class="lead">Accounts I managed as a media buyer. Under NDA, I can't share most of my US work, so these are Brazilian projects I'm allowed to show.</p>
-    <div class="grid g3" style="margin-top:26px">
-      <div class="card res">
-        <h3>ManClub</h3><p class="when">Media Buyer · Sep 2024 – Oct 2024 · 2 mos</p><p>DTC brand · Men's personal care and grooming.</p>
-        <div class="meta"><div>ROAS<b>2.5–3.0</b></div><div>Brand revenue / yr<b>$900K</b></div></div>
-        <p>Meta, Google, YouTube, TikTok and Taboola ads.</p>
-        <a href="https://drive.google.com/drive/folders/1TrFzEVZznpLdtB5cu5Nm_VermPfo-6vv" target="_blank" rel="noopener">See winning ads →</a>
-      </div>
-      <div class="card res">
-        <h3>Idebrasil · Rodrigo Ribas</h3><p class="when">Media Buyer · Jan 2024 – Aug 2024 · 8 mos</p><p>Launch · Mentor for small business owners in Santa Catarina.</p>
-        <div class="meta"><div>ROAS<b>50–77</b></div><div>Revenue / yr<b>$1.2M</b></div></div>
-        <p>Facebook Ads.</p>
-        <a href="https://drive.google.com/drive/folders/1EPmflo9MrD8M4CFMedae2qgniNH08cZs" target="_blank" rel="noopener">See winning ads →</a>
-      </div>
-      <div class="card res">
-        <h3>Elida Dias</h3><p class="when">Media Buyer · Jan 2025 – Mar 2025 · 3 mos</p><p>Info product · Businesswoman and mentor for digital producers.</p>
-        <div class="meta"><div>ROAS<b>1.8–2.3</b></div><div>Revenue / yr<b>$720K</b></div></div>
-        <p>Facebook Ads.</p>
-        <a href="https://drive.google.com/drive/folders/1r9rbO2cUzBH6LZDu7OvVInRSMrCoHb3I" target="_blank" rel="noopener">See winning ads →</a>
-      </div>
-    </div>
   </div>
 </section>
 
